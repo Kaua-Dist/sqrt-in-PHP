@@ -1,0 +1,16 @@
+/*TF2*/
+
+
+
+body {
+        /*Back grond*/
+        background-image: url(Humburger.jpg);
+        /*text , yes i can spoke in english , can i???*/
+        -webkit-text-stroke: 0.7px rgb(97, 97, 97);
+        font-size: 23px;
+        color: black;
+        /*center moment*/
+        text-align: center;
+
+}
+
